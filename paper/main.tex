@@ -1,0 +1,55 @@
+\documentclass[a4paper,11pt]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=1in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\raggedbottom
+\newtheorem{theorem}{Theorem}
+\newcommand{\R}{\mathbb R}
+\title[Pre-regular mixed lattice]{A pre-regular mixed lattice that is not quasi-regular}
+\date{29 November 2026}
+\begin{document}
+\begin{abstract}
+We construct a real mixed lattice vector space whose specific order is contained in its initial order, but whose specific positive cone fails to be closed under mixed lower envelopes. The space is $\R^3$, with a lexicographic initial order and a polyhedral specific cone. A formula for the least feasible point gives the mixed envelopes for every ordered pair.
+\end{abstract}
+\maketitle
+\section{Two orders on a real vector space}
+In a mixed lattice vector space the mixed upper envelope of $(x,y)$ is the least element in the initial order among $z$ with $x\preceq z$ and $y\le z$. The mixed lower envelope is the greatest element in the initial order among $z$ with $z\preceq x$ and $z\le y$. Here $\preceq$ denotes the specific order and $\le$ the initial order. Pre-regularity means $\preceq$ implies $\le$. Quasi-regularity requires closure of the specific positive cone under the ambient mixed envelopes. The real-vector-space existence question is posed in \cite[Remark 2.24]{mixed} and repeated in \cite[Conclusions, Question 1]{thesis}.
+\begin{theorem}
+There is a pre-regular mixed lattice vector space that is not quasi-regular. It can be realized in $\R^3$ with a full-dimensional polyhedral specific positive cone.
+\end{theorem}
+
+Give $\R^3$ the lexicographic initial order, with the first coordinate most significant. Define the specific order by $x\preceq y$ if $y-x\in C$, where
+\[
+ C=\{(a,b,c)\in\R^3:a,b,c\ge0,\quad b+c\ge a\}.
+\]
+The cone is additive, closed under multiplication by nonnegative scalars, and pointed, so it defines a compatible vector order. It has interior, for example near $(1,1,1)$. Its points are lexicographically nonnegative, proving pre-regularity.
+
+\newpage
+\section{The minimum and maximum exist for every pair}
+For $w=(a,b,c)$ set
+\[
+ P(w)=
+ \begin{cases}
+ (0,0,0), & a<0,\\
+ (a,0,a), & a\ge0,\ b<0,\\
+ (a,b,\max\{c,0,a-b\}), & a\ge0,\ b\ge0.
+ \end{cases}
+\]
+We show that $P(w)$ is the lexicographic minimum of $\{z\in C:z\ge w\}$. If $a<0$, the origin is feasible and is the least point of $C$. Otherwise any eligible point has first coordinate at least $a$, and $a$ is attainable. When $b<0$, the least eligible second coordinate is $0$ and the comparison with $w$ imposes no third-coordinate bound. The cone imposes $c'\ge a$, attained at $c'=a$. When $b\ge0$, the least eligible second coordinate is $b$. At $(a,b,c')$ the three lower bounds on $c'$ are $c$, $0$ and $a-b$. Their maximum is feasible and minimal.
+
+Translation identifies $\{z:x\preceq z,\ y\le z\}$ with $x+\{w\in C:y-x\le w\}$. Similarly, $w=x-z$ identifies $\{z:z\preceq x,\ z\le y\}$ with $x-\{w\in C:x-y\le w\}$ and reverses the initial order. Thus the two envelopes are
+\[
+ x+P(y-x)\quad\text{and}\quad x-P(x-y),
+\]
+respectively. This proves the mixed lattice property for all real inputs.
+
+\section{A lower envelope outside the cone}
+Put $x=(1,1,0)$ and $y=(1,0,1)$, both in $C$. Then
+\[
+ x-y=(0,1,-1),\qquad P(x-y)=(0,1,0),\qquad x-P(x-y)=(1,0,0).
+\]
+The last point violates $b+c\ge a$, so the cone is not closed under mixed lower envelopes. Hence the space is not quasi-regular. The initial order is non-Archimedean, as all positive integer multiples of $(0,1,0)$ lie below $(1,0,0)$.
+\bibliographystyle{amsplain}
+\bibliography{references}
+\end{document}

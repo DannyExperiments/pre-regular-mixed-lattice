@@ -1,0 +1,101 @@
+{
+  "title": "A mixed lower envelope leaves the cone",
+  "caption": "The cone points x=(1,1,0) and y=(1,0,1) lie on a=b+c. Their mixed lower envelope z=(1,0,0) has b+c=0<a. The shaded triangle shows part of the section a=1; orange links locate the excluded envelope.",
+  "points": [
+    [
+      "O",
+      0,
+      0,
+      0
+    ],
+    [
+      "x",
+      1,
+      1,
+      0
+    ],
+    [
+      "y",
+      1,
+      0,
+      1
+    ],
+    [
+      "w",
+      1,
+      1,
+      1
+    ],
+    [
+      "z",
+      1,
+      0,
+      0
+    ]
+  ],
+  "edges": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      2,
+      4
+    ]
+  ],
+  "axes": [
+    "a",
+    "b",
+    "c"
+  ],
+  "faces": [
+    [
+      1,
+      2,
+      3
+    ]
+  ],
+  "note": "The full cone is unbounded. Only witness points and a bounded part of its section are drawn.",
+  "problem": "Q3550",
+  "legend": [
+    "Inside the cone",
+    "Excluded mixed lower envelope"
+  ],
+  "arrows": false,
+  "edgeGroups": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+  ],
+  "pointGroups": [
+    0,
+    0,
+    0,
+    0,
+    1
+  ]
+}

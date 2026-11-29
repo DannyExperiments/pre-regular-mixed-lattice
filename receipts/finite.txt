@@ -1,0 +1,1 @@
+Checked 729 ceilings by brute force and the exact closure witness.

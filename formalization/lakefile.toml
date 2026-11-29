@@ -1,0 +1,6 @@
+name = "pre-regular-mixed-lattice"
+version = "1.0.0"
+defaultTargets = ["Envelope"]
+
+[[lean_lib]]
+name = "Envelope"
